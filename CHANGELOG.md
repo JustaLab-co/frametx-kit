@@ -1,3 +1,12 @@
+## [0.5.1](https://github.com/JustaLab-co/frametx-kit/compare/v0.5.0...v0.5.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **build:** bundle ox into cjs output for node 20 ([5ea177a](https://github.com/JustaLab-co/frametx-kit/commit/5ea177a856712e5776f9b28613e5f2547d8e6b2e))
+* **build:** clear dist before tsup and gate release on dist ([b66a8e7](https://github.com/JustaLab-co/frametx-kit/commit/b66a8e7170674565523c7ee4ce7c47196972ae5b))
+* **deps:** upgrade ox to 1.8.16 and migrate p256 ([bcbb5f2](https://github.com/JustaLab-co/frametx-kit/commit/bcbb5f2ca5751cacb21f3129ead4ef12e126a2d6))
+
 # [0.5.0](https://github.com/JustaLab-co/frametx-kit/compare/v0.4.0...v0.5.0) (2026-10-08)
 
 
